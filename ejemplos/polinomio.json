@@ -1,0 +1,35 @@
+{
+  "expression": "x^2+3x+2",
+  "domain": "ℤ",
+  "tree": [
+    "+",
+    [
+      "+",
+      [
+        "^",
+        [
+          "x"
+        ],
+        [
+          "2"
+        ]
+      ],
+      [
+        "*",
+        [
+          "3"
+        ],
+        [
+          "x"
+        ]
+      ]
+    ],
+    [
+      "2"
+    ]
+  ],
+  "atFive": 42,
+  "tex": "\\documentclass{article}\n\\usepackage{amsmath,amssymb}\n\\begin{document}\n\\[ f : \\mathbb{Z} \\to \\mathbb{Z}, \\qquad f(x)=x^{2}+3\\cdot x+2 \\]\n\\end{document}\n",
+  "lean": "def f (x : Int) : Int := (((x ^ (2 : Nat)) + (3 * x)) + 2)\n#check f\n#eval f 5\n\n",
+  "mathlib": false
+}
